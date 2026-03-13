@@ -1,0 +1,5 @@
+{
+  "name": "Redfinity - Infinitamente Conectados",
+  "description": "Landing page premium para servicios de telecomunicaciones en Ecuador: chips, portabilidad e internet hogar.",
+  "requestFramePermissions": ["microphone"]
+}
